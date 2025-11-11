@@ -22,7 +22,7 @@
       "id": "4",
       "text": "Team Meeting",
       "day": "October 12th at 14:00",
-      "reminder": false
+      "reminder": true
     },
     {
       "id": "5",
@@ -34,7 +34,7 @@
       "id": "6",
       "text": "Yoga Class",
       "day": "October 14th at 07:00",
-      "reminder": true
+      "reminder": false
     },
     {
       "id": "7",
@@ -49,10 +49,10 @@
       "reminder": false
     },
     {
-      "id": "1762839866084",
+      "id": 1762857689311,
       "text": "Testing",
-      "day": "24 feb",
-      "reminder": false
+      "day": "24 feb at 05:00",
+      "reminder": true
     }
   ]
 }

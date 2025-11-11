@@ -1,7 +1,7 @@
 <div>
     <app-create-task (onAddNewTask)="addTask($event)"></app-create-task>
     @for (task of tasks(); track task.id) {
-        <div class="bg-gray-300 m-5 px-2 py-2 cursor-pointer rounded-sm w-1/2 flex flex-col  mx-auto">  
+        <div class="bg-gray-300 m-5 px-2 py-2 cursor-pointer rounded-sm md:w-1/2 flex flex-col mx-auto">  
             
             <app-task-item [task]="task" (onDeleteTask)="deleteTask(task)" (onToggleTask)="toggleTask(task)"></app-task-item>
         </div>
