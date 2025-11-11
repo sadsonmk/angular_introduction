@@ -1,0 +1,4 @@
+<div class="p-4" [class.border-l-6]="task()?.reminder" [class.border-l-green-500]="task()?.reminder" (dblclick)="task() ? onToggle(task()!) : null">
+    <h3 class="font-semibold flex justify-between">{{ task()?.text }} <mat-icon [style.color]="'red'" fontIcon="delete" (click)="task() ? onDelete(task()!) : null"></mat-icon></h3>
+    <p>{{ task()?.day }}</p>
+</div>

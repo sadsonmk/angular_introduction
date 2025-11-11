@@ -1,0 +1,23 @@
+<div class="text-center border-2 w-1/2 mx-auto border-green-600">
+  @if (!openForm()) {
+  <form [formGroup]="addTaskForm" (ngSubmit)="addTask()">
+    <div class="m-4">
+      <label for="text" class="mx-2 font-semibold">Text:</label>
+      <input type="text" name="text" id="text" class="w-2/3 border py-1 px-3" formControlName="text"/>
+    </div>
+
+    <div class="m-4">
+      <label for="text" class="mx-2 font-semibold">Day:</label>
+      <input type="text" name="day" id="day" class="w-2/3 border py-1 px-3" formControlName="day" />
+    </div>
+
+    <div class="m-4">
+      <label for="text" class="mx-2 font-semibold">Reminder:</label>
+      <input type="checkbox" name="reminder" id="reminder" class="w-2/3 border py-1 px-5" formControlName="reminder" />
+    </div>
+    <div class="m-4">
+      <input type="submit" [class.bg-gray-400]="!addTaskForm.valid" [class.bg-green-800]="addTaskForm.valid" value="Add Task" class="px-3 py-2  text-white w-full rounded-lg cursor-pointer"[class.hover:bg-green-700]='addTaskForm.valid' [disabled]="!addTaskForm.valid">
+    </div>
+  </form>
+}
+</div> 
